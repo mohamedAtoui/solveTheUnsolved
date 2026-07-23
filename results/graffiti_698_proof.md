@@ -1,4 +1,17 @@
-# A proof of Graffiti Conjecture 698
+# Graffiti Conjecture 698 — independent rediscovery of a known theorem
+
+> **STATUS UPDATE (2026-07-23, post-literature-check): NOT NEW.** The
+> inequality below **is Theorem 6 of Elphick & Aouchiche,
+> "Nordhaus-Gaddum and other bounds for the sum of squares of the positive
+> eigenvalues of a graph" (arXiv:1607.08258, 2016)**, with the same
+> complete-bipartite equality characterization. The intermediate lemma
+> $R \ge m/\lambda_1$ is Favaron–Mahéo–Saclé, Discrete Math. 111 (1993).
+> The Roucairol–Cazenave 2024 table listing WoW #698 as "open" is a stale
+> conjecture-tracking database that was never cross-referenced against the
+> Elphick–Aouchiche proof. The proof below was derived independently and
+> matches theirs; it is kept as a record and as validation of the pipeline
+> (definition calibration + proof + exhaustive verification), not as a claim
+> of priority.
 
 **Statement (WoW #698, Fajtlowicz, "Written on the Wall").**
 *"lenght of negative eigenvalues ≤ the Randic Index."*
