@@ -1,3 +1,5 @@
+> Historical, unreviewed campaign material. Novelty and current literature status are not established. Numerical spectral searches use floating point. See [verification notes](../docs/verification.md).
+
 # Graffiti Conjecture 714 (WoW): partial proof + reduction
 
 **Statement (WoW #714).** *"- mean of nonpositive eigenvalues ≤ sum of

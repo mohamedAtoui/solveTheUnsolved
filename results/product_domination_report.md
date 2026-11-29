@@ -1,3 +1,5 @@
+> Historical, unreviewed campaign material. Novelty and current literature status are not established. Numerical spectral searches use floating point. See [verification notes](../docs/verification.md).
+
 # TxGraffiti Conjecture 3 (arXiv:2409.19379): γₜ(G□H) ≥ γ(G×H)
 
 **Conjecture** (TxGraffiti / Davila et al., *Automated conjecturing with

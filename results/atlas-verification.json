@@ -1,0 +1,14 @@
+{
+  "method": "floating-point spectral regression; not an exact proof",
+  "source": "networkx.graph_atlas_g",
+  "max_vertices": 7,
+  "graphs_checked": 995,
+  "absolute_tolerance": 1e-07,
+  "minimum_margin_698": -0.0,
+  "minimum_margin_714": 0.166666666667,
+  "regime_counts": {
+    "regular": 15,
+    "half_density": 892,
+    "max_degree": 406
+  }
+}

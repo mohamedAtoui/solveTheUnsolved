@@ -1,0 +1,25 @@
+{
+  "scope": "single finite example; not a proof of the conjecture",
+  "factor_graph6": [
+    "A_",
+    "Bg"
+  ],
+  "cartesian_total": {
+    "graph6": "EkSg",
+    "total": true,
+    "minimum": 2,
+    "witness": [
+      1,
+      4
+    ]
+  },
+  "tensor_domination": {
+    "graph6": "EAh?",
+    "total": false,
+    "minimum": 2,
+    "witness": [
+      1,
+      4
+    ]
+  }
+}

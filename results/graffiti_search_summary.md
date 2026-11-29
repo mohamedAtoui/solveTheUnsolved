@@ -1,3 +1,5 @@
+> Historical, unreviewed campaign material. Novelty and current literature status are not established. Numerical spectral searches use floating point. See [verification notes](../docs/verification.md).
+
 # Refutation campaign over 17 open Written-on-the-Wall (Graffiti) conjectures
 
 Fajtlowicz's Graffiti program (1984–) generated hundreds of conjectures;
