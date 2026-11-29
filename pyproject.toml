@@ -1,0 +1,13 @@
+[project]
+name = "solve-the-unsolved"
+version = "0.1.0"
+description = "Reproducible small-graph conjecture checks"
+requires-python = ">=3.10"
+dependencies = ["networkx>=3.4", "numpy>=1.26", "pulp>=2.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
